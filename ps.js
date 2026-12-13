@@ -25,6 +25,3 @@ genButton.addEventListener("click", () => {
 
 
 
-
-
-console.log("ankit gadha hai");
